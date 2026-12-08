@@ -1,0 +1,7 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.graphml
+triples.csv
+input.txt
+gold.json
